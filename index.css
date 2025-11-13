@@ -1,0 +1,81 @@
+#header{
+    margin-top: 0%;
+    height: 80px;
+    background-color: cadetblue;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+*{
+    margin: 0px;
+}
+#logo{
+    height:3rem;
+    width: 3rem;
+    border-radius: 2rem;
+    align-items: center;
+    margin-top: 1rem;
+    padding: none;
+    margin-left: 0px;
+}
+.nav{
+    font-family: sans-serif;
+    justify-content: center;
+    margin-top: 2rem;
+
+}
+#search{
+    height: 2rem;
+    width: 15rem;
+    border-radius: 2rem;
+    border: none;
+    display: flex;
+    align-items: center;
+    margin-top: 1.5rem;
+    /* margin-left: 2rem; */
+  
+}
+ #btnsearch{
+    background-color: rgb(167, 214, 216);
+    border: none;
+    height: 2rem;
+    margin-top: 1.5rem;
+    border-radius: 2rem;
+ }
+#card1{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    z-index: 0;
+    display: flex;
+    flex-direction: column;
+    
+    /* height: 30rem;
+    width: 30rem; */
+    
+  
+}
+#pic1{
+   height: 5rem;
+   width: 5rem;
+   background-color: aquamarine;
+   display: flex;
+   z-index: 1;
+
+
+}
+
+
+footer{
+    height: 2rem;
+    bottom: 0%;
+    background-color: cadetblue;
+    margin-bottom: 0%;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+}
+
+
